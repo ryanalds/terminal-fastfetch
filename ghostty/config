@@ -1,0 +1,34 @@
+# ── Cientista Maluco ──────────────────────────────
+background = #1e1e1e
+foreground = #d1dfd2
+background-opacity = 1
+
+cursor-color = #fb7e00
+cursor-text = #1e1e1e
+selection-background = #ffcc3f
+selection-foreground = #1e1e1e
+
+# pretos / cinzas (azul-petróleo escuro)
+palette = 0=#1e1e1e
+palette = 8=#4d6866
+# vermelho (laranja queimado - erros)
+palette = 1=#e8572a
+palette = 9=#ff7a4d
+# verde (barba / cabelo)
+palette = 2=#9fc089
+palette = 10=#bcd6a8
+# amarelo (óculos e mechas)
+palette = 3=#ffcc3f
+palette = 11=#ffdb73
+# azul (vidraria)
+palette = 4=#5f9a9e
+palette = 12=#8fc4c9
+# magenta (cobre)
+palette = 5=#c7926b
+palette = 13=#e0b08a
+# ciano (jaleco)
+palette = 6=#79b4b0
+palette = 14=#a3d1cd
+# brancos (menta)
+palette = 7=#d1dfd2
+palette = 15=#eef5ee
