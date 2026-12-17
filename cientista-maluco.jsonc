@@ -1,0 +1,55 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "kitty-direct",
+    "source": "/home/ryanalds/Imagens/terminal/cientista-maluco-transparente.png",
+    "position": "left",
+    "width": 42,
+    "height": 21,
+    "padding": { "top": 0, "right": 3 }
+  },
+  "display": {
+    "separator": "  ",
+    "color": {
+      "keys": "38;2;251;126;0",
+      "title": "38;2;255;204;63",
+      "output": "38;2;209;223;210",
+      "separator": "38;2;121;180;176"
+    },
+    "key": { "width": 16 }
+  },
+  "modules": [
+    "title",
+
+    { "type": "custom", "format": "────────────── Sistema ──────────────", "outputColor": "38;2;77;104;102" },
+    { "type": "os",           "key": " OS" },
+    { "type": "kernel",       "key": " Kernel" },
+    { "type": "uptime",       "key": " Uptime" },
+    { "type": "packages",     "key": " Pacotes" },
+    { "type": "shell",        "key": " Shell" },
+
+    { "type": "custom", "format": "───────────── Hardware ──────────────", "outputColor": "38;2;77;104;102" },
+    { "type": "host",         "key": " Host",     "outputColor": "38;2;121;180;176" },
+    { "type": "cpu",          "key": " CPU",      "format": "{name} ({core-types})", "outputColor": "38;2;121;180;176" },
+    { "type": "gpu",          "key": " GPU",      "outputColor": "38;2;121;180;176" },
+    { "type": "memory",       "key": " Memória",  "outputColor": "38;2;121;180;176" },
+    { "type": "swap",         "key": " Swap",     "outputColor": "38;2;121;180;176" },
+    { "type": "disk",         "key": " Disco",    "outputColor": "38;2;121;180;176" },
+    { "type": "display",      "key": " Tela",     "outputColor": "38;2;121;180;176" },
+    { "type": "battery",      "key": " Bateria",  "outputColor": "38;2;121;180;176" },
+    { "type": "poweradapter", "key": " Energia",  "outputColor": "38;2;121;180;176" },
+
+    { "type": "custom", "format": "──────────────── Rede ────────────────", "outputColor": "38;2;77;104;102" },
+    { "type": "localip",      "key": " IP Local", "outputColor": "38;2;159;192;137" },
+    { "type": "locale",       "key": " Locale",   "outputColor": "38;2;159;192;137" },
+
+    { "type": "custom", "format": "─────────────────────────────────────", "outputColor": "38;2;77;104;102" },
+    "break",
+    {
+      "type": "custom",
+      "format": "{#38;2;77;104;102}○{#}  {#38;2;121;180;176}○{#}  {#38;2;159;192;137}○{#}  {#38;2;209;223;210}○{#}  {#38;2;255;204;63}○{#}  {#38;2;251;126;0}○{#}  {#38;2;232;87;42}○{#}  {#38;2;199;146;107}○{#}"
+    },
+    { "type": "custom", "format": "{#1;38;2;251;126;0}while{#} {#38;2;121;180;176}({#}{#1;38;2;255;204;63}!{#}{#38;2;209;223;210}eureka{#}{#38;2;121;180;176}){#} {#38;2;255;204;63}experiment{#}{#38;2;121;180;176}({#}{#38;2;255;204;63}++{#}{#38;2;159;192;137}attempts{#}{#38;2;121;180;176});{#}" },
+    "break"
+  ]
+}

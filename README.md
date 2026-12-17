@@ -8,10 +8,15 @@ Requisitos: ghostty, zsh, fastfetch, Oh My Zsh, powerlevel10k, zsh-syntax-highli
 
 ```sh
 mkdir -p ~/.config/fastfetch ~/.config/ghostty ~/Imagens/terminal
-cp config.jsonc ~/.config/fastfetch/config.jsonc
+cp cientista-maluco.jsonc ~/.config/fastfetch/config.jsonc
 cp ghostty/config ~/.config/ghostty/config
 cp zsh/.zshrc zsh/.p10k.zsh ~/
 cp image/cientista-maluco-transparente.png ~/Imagens/terminal/
 ```
 
-O caminho da imagem em `config.jsonc` é absoluto (`/home/ryanalds/...`); ajuste se o usuário for outro.
+O caminho da imagem em `cientista-maluco.jsonc` é absoluto (`/home/ryanalds/...`); ajuste se o usuário for outro.
+
+## Temas do fastfetch
+
+- `cientista-maluco.jsonc`: Cientista Maluco
+- `config.jsonc`: Heisenberg (copie para `~/.config/fastfetch/config.jsonc` e a imagem dele para `~/Imagens/terminal/`)
